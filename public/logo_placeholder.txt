@@ -1,0 +1,1 @@
+/* The image will be handled by the platform, but I'll update the component to point to it */
